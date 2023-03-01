@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/eat_text"
+        style="@style/main_text"
+        android:layout_marginStart="36dp"
+        android:text="@string/recommend"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/food_image"
+        android:layout_width="290dp"
+        android:layout_height="226dp"
+        android:layout_marginStart="40dp"
+        android:src="@drawable/default_food"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/eat_text" />
+
+    <TextView
+        android:id="@+id/food_text"
+        style="@style/main_text"
+        android:layout_marginStart="5dp"
+        android:text="@string/food"
+        app:layout_constraintStart_toEndOf="@+id/eat_text"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/main_buttons"
+        android:layout_width="120dp"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/food_image">
+
+        <Button
+            android:id="@+id/try_again"
+            style="@style/main_btn"
+            android:layout_height="wrap_content"
+            android:text="@string/reroll" />
+
+        <Button
+            android:id="@+id/search_button"
+            style="@style/main_btn"
+            android:text="@string/MoreInfo" />
+
+        <Button
+            android:id="@+id/edit_list_button"
+            style="@style/main_btn"
+            android:text="@string/ChangeList" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">DóndeComer</string>
+    <string name="save">Guardar Cambios</string>
+    <string name="enter_a_food">Introducir una Comida</string>
+    <string name="add">Agregar</string>
+    <string name="remove">Eliminar</string>
+    <string-array name="foods">
+        <item>Sushi</item>
+        <item>Pizza</item>
+        <item>Hamburguesa</item>
+        <item>ensalada</item>
+        <item>Poutine</item>
+        <item>Fideos</item>
+        <item>Panqueques</item>
+    </string-array>
+    <string name="recommend">Deberías comer:</string>
+    <string name="food">Alimento</string>
+    <string name="reroll">Volver a Rodar</string>
+    <string name="MoreInfo">Más Información</string>
+    <string name="ChangeList">Lista de Cambios</string>
+    <string name="foodList">Lista de Alimentos</string>
+    <string name="remove_limit_msg">Permiso denegado. No puede eliminar la última entrada de esta lista.</string>
+</resources>

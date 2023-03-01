@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">WhereToEat</string>
+    <string name="save">Save Changes</string>
+    <string name="enter_a_food">Enter a food</string>
+    <string name="add">Add</string>
+    <string name="remove">Del</string>
+
+    <string name="recommend">You should eat:</string>
+    <string name="food">Food</string>
+    <string name="reroll">Reroll</string>
+    <string name="MoreInfo">More Info</string>
+    <string name="ChangeList">Change List</string>
+    <string name="foodList">Food List</string>
+    <string name="remove_limit_msg">Permission denied. You cannot remove the last entry of this list.</string>
+
+    <string-array name="foods">
+        <item>Sushi</item>
+        <item>Pizza</item>
+        <item>Burger</item>
+        <item>Salad</item>
+        <item>Poutine</item>
+        <item>Noodles</item>
+        <item>Pancakes</item>
+    </string-array>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">OùManger</string>
+    <string name="save">Sauvegarder Modifications</string>
+    <string name="enter_a_food">Saisir un Aliment</string>
+    <string name="add">Ajouter</string>
+    <string name="remove">Effacer</string>
+    <string-array name="foods">
+        <item>Sushi</item>
+        <item>Pizza</item>
+        <item>Burger</item>
+        <item>Salade</item>
+        <item>Poutine</item>
+        <item>Nouilles</item>
+        <item>Crêpes</item>
+    </string-array>
+    <string name="ChangeList">Modifier la Liste</string>
+    <string name="MoreInfo">Plus d\'Info</string>
+    <string name="reroll">Relancer</string>
+    <string name="food">Aliments</string>
+    <string name="recommend">Tu devrais manger:</string>
+    <string name="foodList">Liste de nourriture</string>
+    <string name="remove_limit_msg">Permission refusée. Vous ne pouvez pas supprimer la dernière entrée de cette liste.</string>
+</resources>
